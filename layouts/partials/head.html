@@ -11,7 +11,7 @@
 <title>{{ $title }}</title>
 <meta name="description" content="{{ $desc }}">
 <meta name="author" content="{{ site.Params.author | default "Luciano Delfino" }}">
-{{ if site.Params.noindex }}<meta name="robots" content="noindex">{{ end }}
+{{ if or site.Params.noindex .Params.noindex }}<meta name="robots" content="noindex">{{ end }}
 <link rel="canonical" href="{{ .Permalink }}">
 <meta name="theme-color" content="#09120e">
 

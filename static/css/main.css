@@ -672,6 +672,16 @@ ol.timeline { position: relative; list-style: none; padding: 0 0 0 var(--space-6
 .notfound__term { margin: var(--space-6) 0; padding: var(--space-4); background: var(--code-bg); border: 1px solid var(--border); border-radius: var(--radius-md); font-size: 14px; line-height: 22px; overflow-x: auto; }
 .notfound__term code { color: var(--muted); }
 .notfound__term span { color: var(--text); }
+/* /en-construccion/: destino temporal de las demos sin deploy */
+.wip .lead { margin-top: var(--space-4); color: var(--muted); }
+.wip__term .wip__ok { color: var(--primary); }
+.wip__term .wip__run { color: var(--accent); animation: wip-pulse 1.6s ease-in-out infinite; }
+.wip__term .wip__bar { color: var(--border); }
+.wip__term .wip__fill { color: var(--primary); text-shadow: 0 0 .4em var(--glow-primary); }
+.wip__term .wip__note { color: var(--muted); }
+.wip__term .wip__caret { animation: wip-blink 1s steps(1) infinite; }
+@keyframes wip-pulse { 50% { opacity: .35; } }
+@keyframes wip-blink { 50% { opacity: 0; } }
 
 /* ---------- 14. Modales (search.html; contrato con keybindings.js) ---------- */
 #search-modal, #help-modal {

@@ -1,0 +1,22 @@
+{{ define "main" }}
+{{- /* Destino temporal del redirect 302 de Cloudflare desde las demos sin deploy. Sin data-pagefind-body: fuera de la búsqueda. */ -}}
+<div class="container section-page notfound wip">
+  <div class="page-head__heading">
+    <h1 class="page-title">Próximamente<span class="cursor cursor--neon" aria-hidden="true">_</span></h1>
+    <p class="prompt">demo en construcción</p>
+  </div>
+  <p class="lead">La demo todavía no está desplegada. Se está cocinando a fuego lento; mientras tanto, la ficha del proyecto cuenta de qué se trata.</p>
+  <pre class="notfound__term wip__term" aria-label="Registro de deploy en curso"><code>$ ./deploy --demo
+<span class="wip__ok">[ok]</span> compilando el código
+<span class="wip__ok">[ok]</span> tests en verde
+<span class="wip__ok">[ok]</span> café número 4
+<span class="wip__run">[..]</span> puliendo el último detalle
+<span class="wip__bar" aria-hidden="true"><span class="wip__fill">████████████████████</span>░░░</span> 87%
+eta: pronto <span class="wip__note"># estimación de programador</span><span class="cursor wip__caret" aria-hidden="true">▌</span></code></pre>
+  <p class="actions">
+    <a class="btn btn--primary" href="{{ "/projects/fenix-app/" | relURL }}">Ver Fenix App</a>
+    <a class="btn btn--primary" href="{{ "/projects/minguitod/" | relURL }}">Ver MinguitoD</a>
+    <a class="btn btn--secondary" href="{{ "/projects/" | relURL }}">Todos los proyectos</a>
+  </p>
+</div>
+{{ end }}
