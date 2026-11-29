@@ -16,7 +16,7 @@
     {{- if or $l.demo $l.repo $l.post }}
     <p class="actions">
       {{- with $l.demo }}<a class="btn btn--primary" href="{{ . }}" rel="noopener">Ver demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>{{ end }}
-      {{- with $l.repo }}<a class="btn btn--secondary" href="{{ . }}" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> Código</a>{{ end }}
+      {{- with $l.repo }}<a class="btn btn--secondary" href="{{ . }}" rel="noopener"><i class="fa-brands {{ if strings.Contains . "gitlab.com" }}fa-gitlab{{ else }}fa-github{{ end }}" aria-hidden="true"></i> {{ $l.repoLabel | default "Código" }}</a>{{ end }}
       {{- with $l.post }}{{ with site.GetPage . }}<a class="btn btn--secondary" href="{{ .RelPermalink }}">Leer el post →</a>{{ end }}{{ end }}
     </p>
     {{- end }}
@@ -37,6 +37,18 @@
 
   <div class="content__body prose project__body" data-pagefind-body>
     {{ .Content }}
+    {{- /* media: videos e imágenes de evidencia. `src` es una URL pública (asset enlazado, p. ej. un upload de GitLab) o un archivo del bundle. */}}
+    {{- range .Params.media }}
+    {{- $src := .src }}{{ with $.Resources.GetMatch .src }}{{ $src = .RelPermalink }}{{ end }}
+    <figure class="project__figure">
+      {{- if eq .tipo "video" }}
+      <video controls preload="metadata" playsinline src="{{ $src }}#t=0.5"{{ with .titulo }} aria-label="{{ . }}"{{ end }}></video>
+      {{- else }}
+      <img src="{{ $src }}" alt="{{ .alt | default .titulo }}" loading="lazy">
+      {{- end }}
+      {{- with .titulo }}<figcaption>{{ . }}</figcaption>{{ end }}
+    </figure>
+    {{- end }}
     {{- with .Params.stack }}
     <h2>Stack</h2>
     <p class="card__tags">{{ range . }}<span class="chip chip--neutral">{{ . }}</span>{{ end }}</p>

@@ -498,6 +498,8 @@ html.wide .post__footer { max-width: var(--measure-wide); }
 .prose em { font-style: italic; }
 .prose img { border-radius: var(--radius-md); border: 1px solid var(--border); margin: var(--space-6) auto; max-width: 100%; }
 .prose figure { margin: var(--space-6) 0; }
+.prose video { display: block; width: 100%; height: auto; border-radius: var(--radius-md); border: 1px solid var(--border); background: var(--surface); }
+.project__figure img { margin: 0 auto; }
 .prose figcaption { margin-top: var(--space-2); font-size: 14px; color: var(--muted); text-align: center; }
 .prose blockquote { margin: var(--space-6) 0; padding: var(--space-4) var(--space-6); border: 1px solid var(--border); border-radius: var(--radius-md); color: var(--muted); font-style: italic; }
 .prose blockquote > :last-child { margin-bottom: 0; }
