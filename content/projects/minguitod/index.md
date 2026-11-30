@@ -13,7 +13,7 @@ coverFit: contain
 stack: [Next.js, React, TypeScript, CodeMirror, Zustand, markdown-it, Fuse.js, IndexedDB, Tailwind, shadcn/ui, Jest, Testing Library, GitHub Actions, AWS CDK]
 links:
   repo: "https://github.com/lucianodlf/minguitod"
-  demo: "https://minguitod.demo.lucianodlf.com.ar"
+  demo: "https://minguitod-demo.lucianodlf.com.ar"
 ---
 
 ## Contexto

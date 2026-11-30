@@ -10,17 +10,24 @@ date: 2021-01-01
 status: finalizado
 featured: false
 weight: 4
+coverFit: contain
 coverLabel: "Fenix App"
 stack: [Node.js, TypeScript, Fastify, OpenAPI, Angular, PostgreSQL, Docker, GCP, WordPress, WooCommerce REST API]
 links:
-  demo: "https://fenixapp.demo.lucianodlf.com.ar"
+  demo: "https://fenixapp-demo.lucianodlf.com.ar"
   repo: "https://gitlab.com/lucianodlf/fenix-pcaja"
   repoLabel: "Wiki en GitLab"
   post: "/posts/fenix-app"
 metrics: [{'value': 'horas → minutos', 'label': 'revisión de deudores, antes sobre fichas de papel'}]
 media:
+- tipo: video
+  src: https://gitlab.com/-/project/23417820/uploads/297ca23c6f4c95d80c5dd5cbda6f5c1c/fenix-demo.mp4
+  titulo: Recorrida de la demo.
 - tipo: imagen
-  src: https://gitlab.com/lucianodlf/fenix-pcaja/-/wikis/historia.png
+  src: https://gitlab.com/lucianodlf/fenix-pcaja/-/wikis/uploads/arquitectura.png
+  titulo: Arquitectura de la versión de 2026 y su relación con el ERP.
+- tipo: imagen
+  src: https://gitlab.com/lucianodlf/fenix-pcaja/-/wikis/uploads/historia.png
   titulo: Historia del repo en diez hitos, de 2021 a 2026.
 ---
 

@@ -10,6 +10,7 @@ date: 2020-11-01
 status: finalizado
 featured: false
 weight: 5
+coverFit: contain
 coverLabel: "UDR Web UI"
 stack: [Node.js, Express, Handlebars, Socket.IO, Alpine.js, SQLite, Raspberry Pi, Linux]
 links:
