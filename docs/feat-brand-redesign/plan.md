@@ -411,7 +411,7 @@ Grid de 1/2/3 columnas. Card igual que en la home más chips de estado (`en uso`
 | `poliedrica` | cliente | ninguno (consultar si el catálogo web es público) | |
 | `innovat` | cliente | ninguno | Benchmarking Ollama |
 | `fenix-app` | cliente | ninguno | |
-| `anca-udr` | cliente | ninguno | |
+| `udr-web-ui` | cliente | ninguno | |
 | `mitarasca` | propio | repo `github.com/lucianodlf/mitarasca`, demo `mitarasca.demo.lucianodlf.com.ar` | |
 | `gplnr` | propio | repo `github.com/lucianodlf/gplnr` | gplnr |
 | `automatizacion-gastos` | propio | repo `github.com/lucianodlf/ia-update-gestion-personal` | Automatizar el registro de gastos (p1) |

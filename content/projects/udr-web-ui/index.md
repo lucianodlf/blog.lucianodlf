@@ -1,5 +1,5 @@
 ---
-# Generado por ~/Projects/portfolio (scripts/build.py anca-udr). No editar a mano.
+# Generado por ~/Projects/portfolio (scripts/build.py udr-web-ui). No editar a mano.
 title: "UDR Web UI"
 summary: "Interfaz web de configuración y monitoreo en tiempo real de una unidad de cinemómetro sobre Raspberry Pi."
 kind: cliente
@@ -33,7 +33,7 @@ media:
 ---
 
 > [!NOTE]
-> Este proyecto fue realizado para un cliente, por lo que su código fuente no se puede publicar. Las capturas y videos corresponden a una demo con datos simulados, algunos aspectos de diseño fueron modificados y se omiten detalles técnicos de la implementación tal como estaba durante mi participación. Esta publicación describe únicamente mi trabajo, no es documentación oficial del producto ni implica respaldo del cliente, y tiene como fin dar a conocer mi experiencia como parte de mi portfolio.
+> Este proyecto fue realizado para un cliente, por lo que su código fuente no se puede publicar. Las capturas y videos corresponden a una demo con datos simulados, algunos aspectos de diseño fueron modificados y se omiten detalles técnicos de la implementación tal como estaba durante mi participación. Esta publicación describe únicamente mi trabajo, no es documentación oficial del producto ni implica respaldo del cliente; su fin es compartir mi experiencia como parte de mi portfolio.
 
 ## Contexto
 
@@ -46,7 +46,7 @@ No había especificación: solo el objetivo y el sistema anterior. Definí la fu
 ## Qué hice
 
 Desarrollé la interfaz web para que los usuarios, mayormente técnicos, tengan una experiencia de uso más intuitiva, además de darle soporte a nuevas funcionalidades.
-Entre 11/2020 y 06/2021 el cliente me volvió a convocar para completar la interfaz web de configuración de la UDR, agregando nuevas características y mantenimiento, y mejorando otras existentes.
+Entre 11/2020 y 06/2021 el cliente me volvió a convocar para completar la interfaz web de configuración de la UDR, agregando nuevas características, dándole mantenimiento y mejorando otras existentes.
 
 - **Servidor web embebido:** Node.js con Express, Handlebars y SQLite sobre la Raspberry Pi.
 - **Tiempo real:** Socket.IO en tres canales (principal, por página y externo) para reflejar el estado del equipo en la interfaz.
@@ -58,9 +58,10 @@ Entre 11/2020 y 06/2021 el cliente me volvió a convocar para completar la inter
 
 ## Resultado
 
-- Interfaz completa y en mantenimiento durante el período, en unos 200 commits.
-- En la modernización, la interfaz suma un historial de capturas con estadísticas del día y un registro de los cambios de configuración (valor anterior y nuevo, sin claves); antes solo se veía la última captura de cada carril y los cambios no dejaban registro.
-- La demo corre con un comando, sin la Raspberry Pi ni el hardware de captura, con tráfico simulado y vista previa en vivo de las cámaras.
+- Interfaz completa y funcional en unos 200 commits.
+- Comunicación en tiempo real con la unidad metrológica y gestión de parámetros de configuración solo para usuarios con credenciales.
+- Sincronización con servidores y por USB para la transmisión de capturas.
+- Modernización: la demo corre con un comando, sin la Raspberry Pi ni el hardware de captura, con tráfico simulado y vista previa en vivo de las cámaras.
 
 ## Evidencia
 
