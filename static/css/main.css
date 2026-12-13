@@ -718,7 +718,14 @@ ol.timeline { position: relative; list-style: none; padding: 0 0 0 var(--space-6
 #search-modal .pagefind-ui__search-input:focus { outline: 2px solid var(--primary); outline-offset: 2px; }
 #search-modal .pagefind-ui__search-input::placeholder { color: var(--muted); opacity: 1; }
 #search-modal .pagefind-ui__form::before { background-color: var(--muted); }
-#search-modal .pagefind-ui__search-clear { background: transparent; color: var(--muted); font-family: var(--font-mono); font-size: 12px; }
+#search-modal .pagefind-ui__search-clear {
+  top: 4px; right: 4px; height: 36px; padding: 0 var(--space-3);
+  background: transparent; color: var(--muted);
+  font-family: var(--font-mono); font-size: 12px;
+  border-radius: var(--radius-sm);
+}
+#search-modal .pagefind-ui__search-clear:hover { color: var(--text); background: var(--primary-soft); }
+#search-modal .pagefind-ui__search-clear:focus-visible { outline: 2px solid var(--primary); outline-offset: 0; }
 #search-modal .pagefind-ui__message { color: var(--muted); font-family: var(--font-mono); font-size: 13px; }
 #search-modal .pagefind-ui__result { padding: var(--space-3) var(--space-3); border-top: 1px solid var(--border); border-radius: var(--radius-sm); }
 #search-modal .pagefind-ui__result-title { font-weight: 600; }
