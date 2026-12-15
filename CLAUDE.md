@@ -80,10 +80,10 @@ Cambios que no son posts (layouts, `data/*.yaml`, CSS, `static/`): commit y push
 
 ### Actualizar el PDF del CV
 ```
-make cv-sync   # copia el CV -v#-base.pdf más reciente a static/files/Luciano-Delfino-CV-latest-base.pdf
+make cv-sync   # copia el CV vigente en español (INDEX.yml) a static/files/Luciano-Delfino-CV-latest-base.pdf
 git add static/files && git commit && git push
 ```
-Origen: `~/Projects/desarrollo-profesional/mi-profile/cv/output/` (o `CV_SRC_DIR=...`). URL pública fija: `/files/Luciano-Delfino-CV-latest-base.pdf` (`data/cv.yaml`, campo `pdf`).
+Origen: `~/Projects/desarrollo-profesional/mi-profile/cv/pdf/` (o `CV_PDF_DIR=...`): toma el PDF de `cv.es` marcado `vigente: true` en `INDEX.yml`, por defecto la versión con contacto (`CV_SC=true` para la sin contacto, `-sc-`). URL pública fija: `/files/Luciano-Delfino-CV-latest-base.pdf` (`data/cv.yaml`, campo `pdf`).
 
 ## Flujo de desarrollo local
 

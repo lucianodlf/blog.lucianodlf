@@ -1,6 +1,6 @@
 .PHONY: dev build serve clean index fix-assets cv-sync
 
-# Copia el último CV base (-v#-) como static/files/Luciano-Delfino-CV-latest-base.pdf
+# Copia el CV vigente en español (según mi-profile/cv/pdf/INDEX.yml) como static/files/Luciano-Delfino-CV-latest-base.pdf
 cv-sync:
 	./scripts/sync-cv.sh
 

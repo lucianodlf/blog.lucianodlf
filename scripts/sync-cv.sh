@@ -1,19 +1,35 @@
 #!/usr/bin/env bash
-# Copia el CV base más reciente (mayor -v#-) al nombre fijo que usa el sitio.
-# Origen configurable con CV_SRC_DIR.
+# Copia el CV vigente en español al nombre fijo que usa el sitio.
+# Lo elige desde mi-profile/cv/pdf/INDEX.yml (pieza cv.es, vigente: true).
+# Origen configurable con CV_PDF_DIR. Por defecto la versión con contacto; CV_SC=true toma la sin contacto (-sc-).
 set -euo pipefail
 
 cd "$(dirname "$0")/.."
 
-SRC_DIR="${CV_SRC_DIR:-$HOME/Projects/desarrollo-profesional/mi-profile/cv/output}"
+PDF_DIR="${CV_PDF_DIR:-$HOME/Projects/desarrollo-profesional/mi-profile/cv/pdf}"
+SC="${CV_SC:-false}"
+INDEX="$PDF_DIR/INDEX.yml"
 DEST="static/files/Luciano-Delfino-CV-latest-base.pdf"
 
-latest=$(ls "$SRC_DIR"/Luciano-Delfino-CV-v[0-9]*-base.pdf 2>/dev/null | sort -V | tail -1)
-if [ -z "$latest" ]; then
-  echo "No se encontró ningún Luciano-Delfino-CV-v#-base.pdf en $SRC_DIR" >&2
+if [ ! -f "$INDEX" ]; then
+  echo "No se encontró $INDEX" >&2
+  exit 1
+fi
+
+matches=$(grep -E "pieza: cv\.es,.*sc: $SC,.*vigente: true" "$INDEX" \
+  | sed -E 's/.*archivo: ([^,]+),.*/\1/')
+count=$(printf '%s\n' "$matches" | grep -c . || true)
+if [ "$count" -ne 1 ]; then
+  echo "Se esperaba 1 PDF vigente de cv.es con sc: $SC en $INDEX y hay $count" >&2
+  exit 1
+fi
+
+src="$PDF_DIR/$matches"
+if [ ! -f "$src" ]; then
+  echo "No existe $src" >&2
   exit 1
 fi
 
 mkdir -p "$(dirname "$DEST")"
-cp "$latest" "$DEST"
-echo "$latest -> $DEST"
+cp "$src" "$DEST"
+echo "$src -> $DEST"
