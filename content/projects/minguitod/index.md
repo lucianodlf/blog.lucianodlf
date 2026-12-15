@@ -14,6 +14,10 @@ stack: [Next.js, React, TypeScript, CodeMirror, Zustand, markdown-it, Fuse.js, I
 links:
   repo: "https://github.com/lucianodlf/minguitod"
   demo: "https://minguitod-demo.lucianodlf.com.ar"
+media:
+- tipo: imagen
+  src: 04-arquitectura.png
+  titulo: 'Arquitectura: deploy por OIDC a S3 + CloudFront y la app local-first en el navegador.'
 ---
 
 ## Contexto
@@ -36,12 +40,13 @@ Lo diseñé y desarrollé de punta a punta, del producto y el sistema de diseño
 
 ## Resultado
 
-- App completa, con el deploy en AWS escrito como código (CDK) y validado con `synth` en CI.
-- 92 casos de test con Jest y Testing Library sobre los módulos de dominio y componentes.
+- App publicada en AWS como v0.2.0: cada release que crea release-please se despliega sola por OIDC, sin access keys.
+- 99 casos de test: 92 con Jest y Testing Library sobre los módulos de dominio y componentes, y 7 sobre el stack CDK.
 - Límites: sin sync entre dispositivos (diferido) y sin adjuntos por decisión de producto.
 
 ## Evidencia
 
 - Capturas con notas de demo inventadas.
+- Diagrama de arquitectura en `docs/arquitectura/` del repo.
 - Sistema de diseño documentado en `DESIGN.md` del repo.
 - Repo y demo enlazados en la ficha.
