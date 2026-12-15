@@ -1,4 +1,4 @@
-# CV web (/cv/). Fuentes: LinkedIn unificado (02/11/26) y CV base v1 (2026-11-04).
+# CV web (/cv/). Fuentes: CV base v2 (cv.es@bf8f316) y LinkedIn unificado, repo desarrollo-profresional (revisado 2026-12-15).
 # Orden y títulos del CV base; detalle y stack de LinkedIn. No publicar teléfono.
 
 name: "Luciano Javier Delfino"
@@ -19,8 +19,8 @@ stats:
   - { value: "ES / EN", label: "nativo / inglés técnico" }
 
 profile:
-  - "Software Engineer backend y full stack con trayectoria en IT desde 2006 y en desarrollo de software desde 2016. Desarrollo APIs REST con Python y FastAPI sobre PostgreSQL y Redis, más frontends con Vue. Antes de dedicarme al desarrollo fui líder implementador y coordiné implementaciones de software para más de 20 clientes de todo el país: de esa etapa traigo el trabajo cercano con producto, negocio y usuarios, ayudando a las personas a resolver problemas y a convertir ideas en procesos y herramientas simples."
-  - "Trabajo de forma AI-Augmented y mi experiencia y criterio guían el proceso: investigo y elijo las herramientas según el proyecto, gestiono el contexto, la memoria y las estrategias de prompting. Uso un workflow personalizado basado en specs para planificar, validar y mejorar los resultados. Los LLMs amplían lo que puedo hacer; la metodología, mi criterio y mis decisiones son con lo que más valor aporto."
+  - "Software Engineer backend y full stack, con trayectoria en IT desde 2006 y en desarrollo de software desde 2016. Desarrollo APIs REST con Python y FastAPI sobre PostgreSQL y Redis, y frontends con Vue. Antes de dedicarme al desarrollo de software, fui líder implementador y coordiné implementaciones para más de 20 clientes de todo el país. De esa etapa conservo el trabajo cercano con producto, negocio y usuarios, ayudando a resolver problemas y transformar ideas en procesos y herramientas simples."
+  - "Trabajo de forma AI-Augmented: mi experiencia y criterio guían el proceso. Investigo y selecciono las herramientas según cada proyecto, gestiono el contexto y la memoria, y diseño las estrategias de interacción con LLMs. Utilizo un workflow personalizado basado en specs para planificar, validar y mejorar los resultados. La asistencia de IA amplía mis capacidades; mi principal aporte está en la metodología, el criterio y la toma de decisiones."
 
 skills:
   - { group: "Backend", items: ["Python", "FastAPI", "Node.js", "Express", "REST APIs"] }
@@ -65,10 +65,11 @@ experience:
     mode: "Proyecto freelance · Remoto"
     summary: "Desarrollé funcionalidades para el backoffice de gestión institucional de la Fundación Innovat (UVT de CONICET): subsidios, vinculación, tesorería y contabilidad. Trabajé en el equipo de desarrollo junto a analistas funcionales y dueños de producto."
     highlights:
-      - "Construí la base de un módulo propio de facturación electrónica con ARCA, extensible y con tests unitarios en Pytest, en reemplazo de un SDK cerrado."
-      - "Diseñé un benchmark de 7 modelos OCR y de visión con Ollama, con inferencia local en CPU frente a GPU en la nube, y entregué un informe técnico con una recomendación."
-      - "Investigué y diseñé un workflow de testing E2E aumentado con IA (Playwright, browser-use y Claude Code), a partir de la documentación del conocimiento del negocio."
-      - "Implementé procesos en segundo plano con ARQ y Redis y configuré los entornos de QA con Docker Compose, Nginx, Caddy y certbot."
+      - "Desarrollé el circuito de gastos (solicitudes, órdenes de servicio y pago), con generación de asientos contables, retenciones y movimientos bancarios."
+      - "Implementé el algoritmo de rendición de gastos, que compensa los gastos con adelantos pendientes por persona y rubro, y genera los reintegros y sus asientos contables."
+      - "Implementé permisos por rol y acción validados en backend, y corregí errores de lógica financiera en conciliaciones de facturas y recibos y saldos de adelantos."
+      - "Construí la base de un cliente propio de facturación electrónica (ARCA), probado en homologación, para reemplazar un SDK que enviaba el certificado y la clave a un servicio externo."
+      - "Diseñé un benchmark de modelos OCR con Ollama y un workflow de testing E2E aumentado con IA, utilizando Playwright y browser-use."
     stack: ["Python", "FastAPI", "SQLAlchemy", "Alembic", "Pydantic", "Poetry", "PostgreSQL", "Redis", "ARQ", "MinIO", "Pytest", "Playwright", "browser-use", "Ollama", "OCR", "Vue.js", "TypeScript", "Docker", "Nginx", "Caddy", "GitLab", "ARCA", "Claude Code"]
 
   - role: "Software Engineer Freelance"
@@ -76,19 +77,19 @@ experience:
     period: "01/2021 – actualidad"
     place: "Santa Fe, Argentina"
     mode: "Autónomo · Híbrido"
-    summary: "Trabajo de forma independiente con personas, emprendimientos y empresas que necesitan ordenar su gestión con software. Empiezo por entender cómo trabajan y qué información manejan, y desde ahí propongo, desarrollo y acompaño hasta que el sistema se usa."
+    summary: "Trabajo de forma independiente con personas, emprendimientos y empresas en el desarrollo e implementación de soluciones de software. Comienzo por comprender sus procesos, necesidades y forma de trabajar para proponer soluciones adecuadas, desarrollar las herramientas y acompañar su puesta en marcha y evolución."
     highlights:
       - "Desarrollo backend y full stack de sistemas internos y de gestión."
-      - "Integración entre plataformas: ERP, ecommerce y APIs."
+      - "Integración de plataformas, ERP, ecommerce y APIs."
       - "Implementación y adaptación de Odoo."
-      - "Automatización de procesos y workflows, con IA cuando aporta valor y validación humana del resultado."
-      - "Relevamiento y análisis funcional, antes de escribir código."
-      - "Soporte y mantenimiento evolutivo."
+      - "Automatización de procesos y diseño de workflows, incorporando herramientas de IA."
+      - "Relevamiento y análisis funcional para definir requerimientos y soluciones."
+      - "Soporte, mantenimiento y evolución de sistemas existentes."
     stack: ["Python", "FastAPI", "Node.js", "Vue.js", "PostgreSQL", "Redis", "Docker", "Odoo", "LiteLLM", "Claude Code", "Spec-Driven Development"]
 
   - role: "Software Engineer"
     company: "Fenix App"
-    period: "11/2022 – 12/2023"
+    period: "01/2021 – 12/2023"
     place: "Santa Fe, Argentina"
     mode: "Proyecto freelance · Remoto"
     summary: "Sistema web de cuentas corrientes, caja y stock para un comercio de artículos del hogar, integrado a un ERP que no cubría sus operaciones reales. Hice el relevamiento, la arquitectura, el desarrollo, las pruebas y la puesta en marcha."
@@ -100,7 +101,7 @@ experience:
 
   - role: "Full Stack Developer · UDR Web UI"
     company: "ANCA S.R.L. (freelance)"
-    period: "04/2022 – 07/2022"
+    period: "11/2020 – 06/2021"
     place: "Santa Fe, Argentina"
     mode: "Autónomo · Remoto"
     summary: "ANCA me volvió a convocar para continuar el desarrollo de la interfaz web de su unidad de cinemómetro sobre Raspberry Pi, que había empezado durante mi etapa en la empresa. Desarrollé nuevas funcionalidades y mantuve la interfaz del sistema embebido."
@@ -161,7 +162,7 @@ education:
 certifications:
   - { title: "Google IT Automation with Python", place: "Coursera", period: "2023" }
   - { title: "Testing QA Manual / Ágil", place: "UTN", period: "2023" }
-  - { title: "Getting Started with Google Cloud", place: "Google Cloud Skills Boost", period: "" }
+  - { title: "Getting Started with Google Cloud", place: "Google Cloud Skills Boost", period: "2023" }
   - { title: "Análisis y Diseño Orientado a Objetos (Java, Web Apps)", place: "ICOP", period: "2008" }
 
 languages:
@@ -182,6 +183,6 @@ complementary:
 timeline:
   - { year: "2026", text: "Poliédrica y AppLogistic · Odoo con LLMs, rutas con MILP" }
   - { year: "2024", text: "Innovat · backoffice institucional en INGAR (CONICET-UTN)" }
-  - { year: "2022", text: "Fenix App · caja, stock y cuentas corrientes" }
+  - { year: "2021", text: "Fenix App · caja, stock y cuentas corrientes" }
   - { year: "2016", text: "ANCA · desarrollo full stack y soporte" }
   - { year: "2008", text: "EMSER · líder implementador, +20 clientes" }
